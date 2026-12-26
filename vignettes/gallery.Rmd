@@ -319,9 +319,9 @@ div(
 ```
 
 ```{r, echo=FALSE, error=FALSE, warning=FALSE, message=FALSE}
-wallgreens  <- tidyquant::tq_get("WBA", from = Sys.Date() - 10)
+apple  <- tidyquant::tq_get("AAPL", from = Sys.Date() - 10)
 
-k <- g2(wallgreens, asp(date, open = open, close = close, high = high, low = low), height = h) %>% 
+k <- g2(apple, asp(date, open = open, close = close, high = high, low = low), height = h) %>% 
   fig_candle() %>% 
   gauge_x_time_cat()
 

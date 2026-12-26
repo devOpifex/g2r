@@ -94,4 +94,4 @@ const getInputValue = (id) => {
   return;
 };
 
-export { actions };
+export { actions, getInputValue };

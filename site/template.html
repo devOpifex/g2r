@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  {{if eq .Path "404.html"}}<base href="/">{{end}}
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{if ne .Title .SiteTitle}}{{.Title}} · {{end}}{{.SiteTitle}}</title>
+  <meta name="description" content="A grammar of graphics for interactive visualisations">
+  <meta property="og:title" content="{{if eq .Title .SiteTitle}}An R package for interactive visualisations{{else}}{{.Title}} · {{.SiteTitle}}{{end}}">
+  <meta property="og:description" content="A grammar of graphics for interactive visualisations">
+  <meta property="og:image" content="https://g2r.opifex.org/g2r_social.png">
+  <meta property="og:image:alt" content="A grammar of graphics for interactive visualisations using g2.js">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@jdatap">
+  <meta name="twitter:site" content="@devOpifex">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{.Root}}favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{.Root}}favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{.Root}}apple-touch-icon-180x180.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;family=Ubuntu+Mono&amp;display=swap">
+  {{if .SyntaxCSS}}<link rel="stylesheet" href="{{.SyntaxCSS}}">{{end}}
+  <link rel="stylesheet" href="{{.Root}}style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TZMQ98HS6D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TZMQ98HS6D');
+  </script>
+</head>
+<body class="pb-page">
+  <header class="pb-header">
+    <a class="pb-brand" href="{{.Root}}index.html">{{.SiteTitle}}</a>
+    <nav class="pb-topnav" aria-label="Sections">{{.TopNav}}</nav>
+    <nav class="pb-topnav pb-topnav--extra" aria-label="Shortcuts">
+      <ul class="pb-topnav__list">
+        <li class="pb-topnav__item"><a class="pb-topnav__link" href="{{.Root}}articles/gallery.html">Gallery</a></li>
+        <li class="pb-topnav__item"><a class="pb-topnav__link" href="{{.Root}}articles/examples.html">Examples</a></li>
+        <li class="pb-topnav__item"><a class="pb-topnav__link" href="{{.Root}}articles/contribute.html">Contribute</a></li>
+      </ul>
+    </nav>
+    {{if .RepoURL}}<a class="pb-repo" href="{{.RepoURL}}">{{.RepoName}}</a>{{end}}
+  </header>
+  <div class="pb-layout{{if not .Sidebar}} pb-layout--full{{end}}">
+    {{if .Sidebar}}<aside class="pb-sidebar"><nav class="pb-nav" aria-label="Pages">{{.Sidebar}}</nav></aside>{{end}}
+    <main class="pb-main"><article class="pb-content">
+{{.Content}}</article></main>
+  </div>
+  <footer class="pb-footer">Developed by <a href="https://opifex.org">Opifex</a> · <a href="{{.Root}}LICENSE.html">MIT License</a> · <a href="https://g2.antv.vision/en">G2.js</a> · <a href="https://alter.opifex.org">alter</a></footer>
+</body>
+</html>

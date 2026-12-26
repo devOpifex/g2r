@@ -23,18 +23,18 @@ iris \%>\%
 \section{Methods}{
 \subsection{Public methods}{
 \itemize{
-\item \href{#method-enter}{\code{Animation$enter()}}
-\item \href{#method-leave}{\code{Animation$leave()}}
-\item \href{#method-appear}{\code{Animation$appear()}}
-\item \href{#method-update}{\code{Animation$update()}}
-\item \href{#method-print}{\code{Animation$print()}}
-\item \href{#method-retrieve}{\code{Animation$retrieve()}}
-\item \href{#method-clone}{\code{Animation$clone()}}
+\item \href{#method-Animation-enter}{\code{Animation$enter()}}
+\item \href{#method-Animation-leave}{\code{Animation$leave()}}
+\item \href{#method-Animation-appear}{\code{Animation$appear()}}
+\item \href{#method-Animation-update}{\code{Animation$update()}}
+\item \href{#method-Animation-print}{\code{Animation$print()}}
+\item \href{#method-Animation-retrieve}{\code{Animation$retrieve()}}
+\item \href{#method-Animation-clone}{\code{Animation$clone()}}
 }
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-enter"></a>}}
-\if{latex}{\out{\hypertarget{method-enter}{}}}
+\if{html}{\out{<a id="method-Animation-enter"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-enter}{}}}
 \subsection{Method \code{enter()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$enter(animation = NULL, easing = NULL, delay = NULL, duration = NULL)}\if{html}{\out{</div>}}
@@ -58,8 +58,8 @@ Animation to use on enter
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-leave"></a>}}
-\if{latex}{\out{\hypertarget{method-leave}{}}}
+\if{html}{\out{<a id="method-Animation-leave"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-leave}{}}}
 \subsection{Method \code{leave()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$leave(animation = NULL, easing = NULL, delay = NULL, duration = NULL)}\if{html}{\out{</div>}}
@@ -83,8 +83,8 @@ Animation to use on leave
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-appear"></a>}}
-\if{latex}{\out{\hypertarget{method-appear}{}}}
+\if{html}{\out{<a id="method-Animation-appear"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-appear}{}}}
 \subsection{Method \code{appear()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$appear(
@@ -114,8 +114,8 @@ Animation to use on appear
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-update"></a>}}
-\if{latex}{\out{\hypertarget{method-update}{}}}
+\if{html}{\out{<a id="method-Animation-update"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-update}{}}}
 \subsection{Method \code{update()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$update(
@@ -143,8 +143,8 @@ Animation to use on appear
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-print"></a>}}
-\if{latex}{\out{\hypertarget{method-print}{}}}
+\if{html}{\out{<a id="method-Animation-print"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-print}{}}}
 \subsection{Method \code{print()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$print()}\if{html}{\out{</div>}}
@@ -156,8 +156,8 @@ Print
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-retrieve"></a>}}
-\if{latex}{\out{\hypertarget{method-retrieve}{}}}
+\if{html}{\out{<a id="method-Animation-retrieve"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-retrieve}{}}}
 \subsection{Method \code{retrieve()}}{
 \subsection{Usage}{
 \if{html}{\out{<div class="r">}}\preformatted{Animation$retrieve()}\if{html}{\out{</div>}}
@@ -169,8 +169,8 @@ Retrieve the animation list
 
 }
 \if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-clone"></a>}}
-\if{latex}{\out{\hypertarget{method-clone}{}}}
+\if{html}{\out{<a id="method-Animation-clone"></a>}}
+\if{latex}{\out{\hypertarget{method-Animation-clone}{}}}
 \subsection{Method \code{clone()}}{
 The objects of this class are cloneable with this method.
 \subsection{Usage}{

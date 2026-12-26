@@ -104,7 +104,10 @@ aapl %>%
 ```{r}
 library(quantmod)
 
-rate <- getFX("EUR/CHF", auto.assign = FALSE)
+rate <- getSymbols("EURCHF=X", from = Sys.Date() - 180, auto.assign = FALSE) %>% 
+  Cl() %>% 
+  na.omit()
+names(rate) <- "EUR.CHF"
 
 g2(rate, asp(x, EUR.CHF)) %>% 
   fig_line()

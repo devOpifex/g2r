@@ -70,7 +70,7 @@ Make changes or additions to those file then bundle them with packer.
 packer::bundle_dev()
 ```
 
-The above bundles the JavaScript with inline sourcemap for debugging. This, however, creates a large `.js` file which breaks `R CMD Check`, etc. Only use it as you develop and do not submit PR with the sourcemap, do not build [pkgdown](https://github.com/r-lib/pkgdown) site with this large JavaScript file either.
+The above bundles the JavaScript with inline sourcemap for debugging. This, however, creates a large `.js` file which breaks `R CMD Check`, etc. Only use it as you develop and do not submit PR with the sourcemap, do not build the [publico](https://github.com/devOpifex/publico) site with this large JavaScript file either.
 
 Make sure you bundle for prod which performs all required optimisations (tree-shaking, minification, etc.).
 
@@ -98,7 +98,7 @@ Any additions, fixes, etc. __must__ be accompanied by tests.
 
 ## Man & Docs
 
-Make sure document your functions with roxygen2 with examples, etc. Optionally, add something to the pkgdown site.
+Make sure document your functions with roxygen2 with examples, etc. Optionally, add something to the website: vignettes are in `vignettes/`, the homepage and theme in `site/`. This requires [publico](https://github.com/devOpifex/publico).
 
 ```bash
 make site

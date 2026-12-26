@@ -30,7 +30,7 @@ The function `fig_map` accepts multiple dat formats. Beware of the size and leve
 The function accepts `sf` objects.
 
 ```{r}
-nc <- sf::st_read(system.file("shape/nc.shp", package="sf"))
+nc <- sf::st_read(system.file("shape/nc.shp", package="sf"), quiet = TRUE)
 
 g2() %>% 
   fig_map(asp(color = AREA, tooltip = NAME), map = nc) %>% 

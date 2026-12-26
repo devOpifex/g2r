@@ -36,7 +36,7 @@ get_gadm_data <- function(iso3c, level = c(0, 1, 2, 3, 4), keep = 0.05) {
   iso3c <- toupper(iso3c)
 
   # base GADM URL
-  BASE <- "https://biogeo.ucdavis.edu/data/gadm3.6/Rsp/gadm36_%s_%s_sp.rds"
+  BASE <- "https://geodata.ucdavis.edu/gadm/gadm3.6/Rsp/gadm36_%s_%s_sp.rds"
 
   #  download to temp
   url <- sprintf(BASE, iso3c, level[1])

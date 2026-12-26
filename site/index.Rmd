@@ -1,0 +1,48 @@
+---
+title: "g2r"
+---
+
+```{r, include = FALSE}
+library(g2r)
+data(penguins, package = "palmerpenguins")
+```
+
+<div class="hero">
+<img src="logo.png" alt="g2r logo" />
+<div>
+<p class="hero-lead">Interactive grammar of graphics for R: a wrapper for the <a href="https://g2.antv.vision/en">G2.js</a> visualisation library.</p>
+<p><a class="pb-button" href="articles/get-started.html">Get started</a> <a class="pb-button button-orange" href="articles/gallery.html">Gallery</a></p>
+</div>
+</div>
+
+```r
+# install.packages("remotes")
+remotes::install_github("devOpifex/g2r")
+```
+
+<div class="row">
+<div class="col-sm-3"><div class="panel panel-info"><div class="panel-heading">Easy to use</div><div class="panel-body">An intuitive, familiar, and easy to pick up <a href="articles/aspects.html">API</a>.</div></div></div>
+<div class="col-sm-3"><div class="panel panel-info"><div class="panel-heading">Crosstalk</div><div class="panel-body">Support for <a href="articles/crosstalk.html">crosstalk</a> selection and filtering.</div></div></div>
+<div class="col-sm-3"><div class="panel panel-info"><div class="panel-heading">Shiny</div><div class="panel-body">Integration with <a href="articles/shiny.html">shiny</a> events and proxies.</div></div></div>
+<div class="col-sm-3"><div class="panel panel-info"><div class="panel-heading">Rmd</div><div class="panel-body">Integration for dynamic charts in <a href="articles/actions.html">Rmarkdown</a>.</div></div></div>
+</div>
+
+## Example
+
+```{r}
+g2(penguins, asp(flipper_length_mm, body_mass_g, color = species)) %>%
+  fig_point(
+    asp(size = body_mass_g, shape = "circle"),
+    fillOpacity = .5,
+    stroke = 0
+  ) %>%
+  fig_smooth() %>%
+  axis_title_x("Flipper Length (mm)") %>%
+  axis_title_y("Body Mass (gram)") %>%
+  axis_y(title = list(offset = 50)) %>%
+  gauge_color_g2rq()
+```
+
+## Limitations
+
+g2r currently does not work well with **large datasets** (performance drop), and some features are still under development, namely **rmarkdown actions**, **shiny proxies**, and **maps**. **Theming** is currently rather unwieldy.

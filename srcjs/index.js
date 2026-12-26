@@ -1,1 +1,1 @@
-import './widgets/g2r.js'
+import "./widgets/g2r.js";

@@ -16,7 +16,7 @@ knitr::opts_chunk$set(
 library(g2r)
 ```
 
-The `qg2` function allows quickly drawing plots from different types of objects. If you want to reproduce these but have more control on the chart (color, etc.) then please see the [recipes vignette](/articles/recipes) vignettes.
+The `qg2` function allows quickly drawing plots from different types of objects. If you want to reproduce these but have more control on the chart (color, etc.) then please see the [recipes vignette](/articles/recipes.html) vignettes.
 
 ## Dot and whisker
 
@@ -64,7 +64,10 @@ aapl %>%
 ```
 
 ```{r}
-rate <- getFX("EUR/CHF", auto.assign = FALSE)
+rate <- getSymbols("EURCHF=X", from = Sys.Date() - 180, auto.assign = FALSE) %>% 
+  Cl() %>% 
+  na.omit()
+names(rate) <- "EUR.CHF"
 
 qg2(rate)
 ```
